@@ -1,0 +1,1 @@
+{"name":"automated-outreach","version":"1.0.0","main":"src/index.js","type":"commonjs","scripts":{"start":"node src/index.js"},"dependencies":{"@inquirer/prompts":"^8.5.2","axios":"^1.8.0","chalk":"^5.4.1","dotenv":"^16.4.7","inquirer":"^12.4.1"}}
